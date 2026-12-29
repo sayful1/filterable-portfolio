@@ -4,7 +4,7 @@ Tags: portfolio, portfolio gallery, portfolio plugin, sortable portfolio, projec
 Requires at least: 6.0
 Requires PHP: 7.0
 Tested up to: 7.2
-Stable tag: 1.6.7
+Stable tag: 1.6.8
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.txt
 
@@ -103,6 +103,9 @@ Here is a list of all default meta fields: _project_images, _client_name, _proje
 6. Filterable Portfolio edit page.
 
 == Changelog ==
+
+= version 1.6.8 - 2026-12-29 =
+* fix: preserve gallery form inputs during metabox sanitization
 
 = version 1.6.7 - 2026-12-29 =
 * Check compatibility with WordPress 7.2
