@@ -111,6 +111,10 @@ class Filterable_Portfolio_Helper {
 			$portfolios_args['paged'] = intval( $args['page'] );
 		}
 
+		if ( array_key_exists( 'has_password', $args ) ) {
+			$portfolios_args['has_password'] = $args['has_password'];
+		}
+
 		if ( isset( $args['featured'] ) && $args['featured'] === true ) {
 			$portfolios_args['meta_query'] = array(
 				array(

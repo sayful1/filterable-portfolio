@@ -3,15 +3,14 @@
  * Plugin Name: Filterable Portfolio
  * Plugin URI: https://github.com/sayful1/filterable-portfolio
  * Description: A WordPress plugin to display portfolio images with filtering.
- * Version: 1.6.6
- * Author: Majeed Raza
+ * Version: 1.6.7
+ * Author: Sayful Islam
  * Author URI: https://github.com/sayful1/
  * License: GPLv3
  * License URI: https://www.gnu.org/licenses/gpl-3.0.txt
  * Text Domain: filterable-portfolio
  * Domain Path: /languages
  * Requires at least: 6.0
- * Tested up to: 7.0
  * Requires PHP: 7.0
  */
 

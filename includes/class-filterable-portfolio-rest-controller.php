@@ -89,8 +89,9 @@ class Filterable_Portfolio_REST_Controller extends WP_REST_Controller {
 		$orderby  = $request->get_param( 'orderby' );
 
 		$args = [
-			'page'     => $page,
-			'per_page' => $per_page,
+			'page'         => $page,
+			'per_page'     => $per_page,
+			'has_password' => false,
 		];
 
 		if ( $request->get_param( 'featured' ) ) {

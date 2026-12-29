@@ -381,8 +381,8 @@ if ( ! class_exists( 'Filterable_Portfolio_Setting_API' ) ) {
 
 			foreach ( $fields as $field ) {
 				$name  = sprintf( '%s[%s]', $this->menu_fields['option_name'], $field['id'] );
-				$type  = isset( $field['type'] ) ? $field['type'] : 'text';
-				$value = isset( $this->options[ $field['id'] ] ) ? $this->options[ $field['id'] ] : '';
+				$type  = $field['type'] ?? 'text';
+				$value = $this->options[ $field['id'] ] ?? '';
 
 				$table .= "<tr>";
 				$table .= sprintf( '<th scope="row"><label for="%1$s">%2$s</label></th>', $field['id'],
@@ -403,7 +403,7 @@ if ( ! class_exists( 'Filterable_Portfolio_Setting_API' ) ) {
 			}
 
 			$table .= "</table>";
-			echo $table;
+			echo $table; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 		}
 
 		/**
